@@ -19,9 +19,9 @@ const traducoes = {
         },
         hero: {
             ola: "Olá, eu sou",
-            cargo: "Desenvolvedor Front-End",
+            cargo: "Desenvolvedor Full Stack",
             descricao:
-                "Desenvolvedor Frontend especializado na construção de interfaces modernas, performáticas e escaláveis, com foco em React, JavaScript, HTML e CSS. Tenho experiência no desenvolvimento de aplicações responsivas, componentizadas e integradas a APIs REST, sempre aplicando boas práticas de arquitetura, código limpo e foco na experiência do usuário.",
+                "Desenvolvedor Full Stack focado na construção de aplicações completas, do front-end ao back-end, com React, JavaScript, Node.js, Python e bancos SQL. Tenho experiência no desenvolvimento de sistemas de gestão, painéis e sites responsivos, componentizados e integrados a APIs REST, sempre aplicando boas práticas de arquitetura, código limpo e foco na experiência do usuário.",
             curriculo: "Baixar Currículo",
             foto: "Foto de Lucas Dionisio",
         },
@@ -82,9 +82,9 @@ const traducoes = {
         },
         hero: {
             ola: "Hi, I'm",
-            cargo: "Front-End Developer",
+            cargo: "Full Stack Developer",
             descricao:
-                "Front-end developer specialized in building modern, high-performance and scalable interfaces, focused on React, JavaScript, HTML and CSS. I have experience developing responsive, component-based applications integrated with REST APIs, always applying good architecture practices, clean code and a focus on user experience.",
+                "Full stack developer focused on building complete applications, from front-end to back-end, with React, JavaScript, Node.js, Python and SQL databases. I have experience developing management systems, dashboards and websites that are responsive, component-based and integrated with REST APIs, always applying good architecture practices, clean code and a focus on user experience.",
             curriculo: "Download Resume",
             foto: "Photo of Lucas Dionisio",
         },
@@ -145,9 +145,9 @@ const traducoes = {
         },
         hero: {
             ola: "Hola, soy",
-            cargo: "Desarrollador Front-End",
+            cargo: "Desarrollador Full Stack",
             descricao:
-                "Desarrollador Frontend especializado en la construcción de interfaces modernas, eficientes y escalables, con enfoque en React, JavaScript, HTML y CSS. Tengo experiencia en el desarrollo de aplicaciones responsivas, basadas en componentes e integradas con APIs REST, aplicando siempre buenas prácticas de arquitectura, código limpio y enfoque en la experiencia del usuario.",
+                "Desarrollador Full Stack enfocado en la construcción de aplicaciones completas, del front-end al back-end, con React, JavaScript, Node.js, Python y bases de datos SQL. Tengo experiencia en el desarrollo de sistemas de gestión, paneles y sitios web responsivos, basados en componentes e integrados con APIs REST, aplicando siempre buenas prácticas de arquitectura, código limpio y enfoque en la experiencia del usuario.",
             curriculo: "Descargar Currículum",
             foto: "Foto de Lucas Dionisio",
         },
